@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad: {{ NOMBRE_ACTIVIDAD }} - Fecha límite: {{ FECHA_LIMITE }} - {{ NOMBRE_TIENDA }}</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f4f4f4;">
+    <div style="max-width: 600px; margin: 20px auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+        
+        <div style="background-color: #2c3e50; color: #ffffff; padding: 30px; text-align: center;">
+            <h1 style="margin: 0; font-size: 24px;">📋 Notificación de Actividad Pendiente</h1>
+        </div>
+        
+        <div style="padding: 40px 30px;">
+            <p style="font-size: 16px; color: #333333; margin-bottom: 20px;">Estimado/a Usuario/a,</p>
+            
+            <p style="color: #555555; line-height: 1.6;">Le informamos que tiene una actividad asignada que requiere su atención.</p>
+            
+            <div style="background-color: #f8f9fa; border-left: 4px solid #3498db; padding: 20px; margin: 25px 0;">
+                <div style="margin: 12px 0; font-size: 15px;">
+                    <span style="font-weight: bold; color: #2c3e50; display: inline-block; min-width: 140px;">🏬 Tienda:</span>
+                    <span style="color: #555555;">{{ NOMBRE_TIENDA }}</span>
+                </div>
+                
+                <div style="margin: 12px 0; font-size: 15px;">
+                    <span style="font-weight: bold; color: #2c3e50; display: inline-block; min-width: 140px;">📌 Actividad:</span>
+                    <span style="color: #555555;">{{ NOMBRE_ACTIVIDAD }}</span>
+                </div>
+                
+                <div style="margin: 12px 0; font-size: 15px;">
+                    <span style="font-weight: bold; color: #2c3e50; display: inline-block; min-width: 140px;">📅 Fecha de inicio:</span>
+                    <span style="color: #555555;">{{ FECHA_INICIO }}</span>
+                </div>
+                
+                <div style="margin: 12px 0; font-size: 15px;">
+                    <span style="font-weight: bold; color: #2c3e50; display: inline-block; min-width: 140px;">⏰ Fecha límite:</span>
+                    <span style="color: #555555;">{{ FECHA_LIMITE }}</span>
+                </div>
+            </div>
+            
+            <div style="background-color: #fff3cd; padding: 15px; border-radius: 5px; margin: 20px 0; border: 1px solid #ffc107;">
+                <span style="font-weight: bold; color: #856404;">⚠️ Importante:</span>
+                <span style="color: #856404;"> Por favor, complete esta actividad antes del </span>
+                <strong style="color: #856404;">{{ FECHA_LIMITE }}</strong>
+            </div>
+            
+            <p style="color: #555555; line-height: 1.6;">
+                Si tiene alguna pregunta o necesita asistencia adicional, no dude en contactarnos.
+            </p>
+        </div>
+        
+        <div style="background-color: #ecf0f1; padding: 20px; text-align: center; font-size: 13px; color: #7f8c8d;">
+            <p style="margin: 5px 0;">Este es un correo automático, por favor no responda a este mensaje.</p>
+            <p style="margin: 5px 0;">&copy; 2026 - Todos los derechos reservados</p>
+        </div>
+        
+    </div>
+</body>
+</html>
